@@ -1,6 +1,5 @@
 # ConvoX - Chat Application 
 
-ConvoX is chat application build with the power of MERN Stack. You can find the tutorial [here](https://www.youtube.com/watch?v=otaQKODEUFs)
 
 
 ![login page](./images/ConvoX_login.png)
